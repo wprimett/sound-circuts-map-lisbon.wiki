@@ -21,3 +21,15 @@
 4. Refresh the browser window and try again, allow location when prompted
 
    <img src="https://user-images.githubusercontent.com/9369774/135720120-fdf4057d-d788-4e0c-b5a5-9272f449031a.PNG" alt="Safari_location_popup" width=128px height=227px />
+
+
+# Enable Location Services on Chrome (Android)
+
+1. On your Android phone or tablet, open the Chrome app Chrome.
+2. To the right of the address bar, tap More More and then Settings.
+3. Tap Site settings and then Location.
+4. Turn Location on or off.
+
+To change the settings for a specific site, tap the site name listed below.
+
+Taken from [Google Help Centre](https://support.google.com/chrome/answer/142065?hl=en&co=GENIE.Platform%3DAndroid&oco=0)
